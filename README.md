@@ -271,6 +271,4 @@ Thus, an AI-powered retail customer support chatbot was successfully designed us
 
 The experiment demonstrated that effective prompt engineering helps AI models generate accurate, relevant, clear, and polite responses to customer inquiries. Hence, the chatbot can improve customer support efficiency and enhance the overall customer experience in a retail environment.
 
----
 
-**Experiment Completed Successfully.**
